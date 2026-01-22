@@ -9,8 +9,6 @@
 
 ![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=modiparshva&theme=transparent&show_icons=true&bg_color=0111111)
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=modiparshva&theme=github-dark&bg_color=transparent&point=515177&hide_border=true)
-
 ![Trophies](https://github-profile-trophy.vercel.app/?username=modiparshva&theme=onedark&no-frame=False&row=1&&margin-w=20&no-bg=true)
 
 
